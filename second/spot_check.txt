@@ -1,0 +1,14 @@
+# Spot check of five doubtful places (6 Dec 2026). Two models read enlarged crops; neither was given values or the first reading. Prompt: PROMPT_spot_check.md
+# img1 = last word of L34, img2 = L29, img3 = L19, img4 = first word of L42, img5 = first word of L03
+[Sonnet]
+img1: dias lam i lam K sq
+img2: Fr i X lam ls/?
+img3: 7 lam vee sqd i pi lam
+img4: Fr i ls/"s" lam X/dias i sq
+img5: 7 brkR i pi ?
+[Haiku]
+img1: dias x i lam K brk
+img2: Fr i x lam ls
+img3: 7 lam vee sqd i pi lam
+img4: Fr i "s" lam x i brk
+img5: Fr brkR i pi

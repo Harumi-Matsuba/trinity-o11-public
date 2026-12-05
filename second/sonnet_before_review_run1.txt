@@ -1,0 +1,47 @@
+# Earlier comparison run (before the review; line images cropped tightly, no example sheet), Claude Sonnet, 2 calls (15 and 31 lines). Prompt: PROMPT_1.md. Used when reviewing the first reading, so not counted as independent.
+L01: sq 7 i vee m / diab i lam Fr sq z 3 z x ^i Fr vee m / ?
+L02: vee vee 3 vee pi / vee i x x z / m vee brk ls / lam 7 b sq
+L03: Fr i pi / ? / sqd lam b
+L04: lam pi x i m sq pi ls / dias 7 lam b
+L05: x i 3 dias i x
+L06: 7 lam vee sqd lam pi vee pi
+L07: q 3 z q lam 3 brk i sq / b q i 3 i x vee b / vee i pi
+L08: dias lam 7 pi z sq / b z dias z / b q z pi z
+L09: K vee 7 x z
+L10: dias z 3 dias z 3 i b
+L11: z i z 3 b ls lam 7 z
+L12: lam i dias z pi
+L13: brk vee 7 ^lam m pi lam 3 i b
+L14: brk lam 7 lam m pi lam 3 i b
+L15: x i brk i lam
+L16: q sq 7 vee q sq sqd i vee m
+L17: ls i 3 sqd X zb vee pi dias z
+L18: 7 lam 3 3 z pi K 3 lam vee X
+L19: 7 lam vee sqd i pi lam
+L20: 7 lam vee sqd lam pi vee m
+L21: X z 3 q z pi X i pi
+L22: brk sq 7 sq brk sq pi i vee m
+L23: lam brk z X X z 3 q z pi
+L24: X i m
+L25: lam brk z X vee i pi i
+L26: X z 3
+L27: q z pi X i pi
+L28: lam brk z X
+L29: q i X vee ls
+L30: sqd sq z pi / lam 3 sq m lam X dias vee b
+L31: brk i pi lam m z i
+L32: vee m
+L33: q vee dias X 3
+L34: q 3 z q lam 3 X zb i sq / 7 i pi dias pi sq / dias lam i K sq
+L35: X lam 3 X lam 3 i
+L36: X lam 3 X lam 3 i / brk 3 vee i sq
+L37: vee sq m / lam 3 b z pi i K sq
+L38: lam 3 b z pi i K lam 7 i lam
+L39: lam 3 b z pi i brk i
+L40: lam 3 b z
+L41: lam 3 b z pi brk i
+L42: brk i ls lam X i sq / lam 3 b z pi i brk i
+L43: lam 7 diab i
+L44: lam 3 b z pi i brk m
+L45: lam 3 b z pi brk i
+L46: sqd sq vee / 7 i b / q z X 3 z
